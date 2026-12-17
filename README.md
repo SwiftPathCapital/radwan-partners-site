@@ -20,7 +20,7 @@ Plain static HTML and CSS. No JavaScript, no tracking, no external requests.
 Business details (appear on every page footer and in the JSON-LD data)
 - [x] Address filled in: 915 Middle River Rd. Suite 501, Fort Lauderdale, FL 33304 (confirm the street suffix against your USPS address)
 - [x] Hours: Mon-Sat 10 AM-9 PM Eastern (done)
-- [ ] Legal entity type, e.g. LLC or Inc. (About page)
+- [x] Legal entity: LLC (done; confirm it matches your EIN letter exactly)
 - [ ] Domain: the site assumes https://radwanpartners.com (non-www). Change it if different.
 
 Contact form
