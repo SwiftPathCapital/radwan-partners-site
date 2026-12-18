@@ -67,3 +67,8 @@ address{font-style:normal}
 .foot-grid{grid-template-columns:1fr 1fr}
 .dest-cards{grid-template-columns:repeat(3,1fr)}
 }
+
+.photos{list-style:none;padding:0;display:grid;gap:.75rem;grid-template-columns:repeat(auto-fill,minmax(14rem,1fr))}
+.photos figure{margin:0}
+.photos img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;border-radius:.5rem}
+.photos figcaption{font-size:.9rem;margin-top:.3rem}
